@@ -1,0 +1,5 @@
+.DS_Store
+sound-hooks.conf
+forward
+sounds/*
+!sounds/README.md
